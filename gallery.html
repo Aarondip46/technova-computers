@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the TechNova Computers interactive technology gallery">
+
+    <title>TechNova Computers | Gallery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Header and navigation -->
+
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html">
+                TechNova Computers
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="site-nav"
+                    hidden>
+                Menu
+            </button>
+
+            <nav id="site-nav" aria-label="Main navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+
+                    <li>
+                        <a href="gallery.html" aria-current="page">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Gallery introduction -->
+
+        <section class="surface">
+
+            <div class="container page-intro">
+
+                <h1>Technology Gallery</h1>
+
+                <p>
+                    Explore computer setups, gaming systems,
+                    hardware components and computer services.
+                    Select any image to view a larger version.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Image gallery -->
+
+        <section class="container section">
+
+            <h2>Technology in Action</h2>
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-card">
+
+                    <button class="gallery-button"
+                            type="button"
+                            data-title="Gaming Computer Setup"
+                            data-caption="A performance-focused desktop computer setup for gaming and entertainment."
+                            aria-label="Enlarge gaming computer image">
+
+                        <img src="images/desktop.jpg"
+                             alt="Gaming desktop computer with illuminated hardware"
+                             loading="lazy">
+
+                        <span>View Larger Image</span>
+
+                    </button>
+
+                    <figcaption>
+
+                        <h3>Gaming Computer Setup</h3>
+
+                        <p>
+                            Discover performance-focused gaming
+                            computers and accessories.
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button class="gallery-button"
+                            type="button"
+                            data-title="Productive Workspace"
+                            data-caption="A modern computer workstation designed for work and study."
+                            aria-label="Enlarge workstation image">
+
+                        <img src="images/workspace.jpg"
+                             alt="Computer workstation with a monitor and desk accessories"
+                             loading="lazy">
+
+                        <span>View Larger Image</span>
+
+                    </button>
+
+                    <figcaption>
+
+                        <h3>Productive Workspace</h3>
+
+                        <p>
+                            Explore computer setups for students
+                            and professionals.
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button class="gallery-button"
+                            type="button"
+                            data-title="PC Components"
+                            data-caption="Computer hardware components used in custom builds and upgrades."
+                            aria-label="Enlarge computer components image">
+
+                        <img src="images/components.jpg"
+                             alt="Computer hardware components used for building a PC"
+                             loading="lazy">
+
+                        <span>View Larger Image</span>
+
+                    </button>
+
+                    <figcaption>
+
+                        <h3>PC Components</h3>
+
+                        <p>
+                            Explore hardware for custom computer
+                            builds and performance upgrades.
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button class="gallery-button"
+                            type="button"
+                            data-title="Computer Repairs"
+                            data-caption="A computer technician working on hardware maintenance and repairs."
+                            aria-label="Enlarge computer repair image">
+
+                        <img src="images/repair.jpg"
+                             alt="Technician working on computer hardware"
+                             loading="lazy">
+
+                        <span>View Larger Image</span>
+
+                    </button>
+
+                    <figcaption>
+
+                        <h3>Computer Repairs</h3>
+
+                        <p>
+                            Discover computer maintenance and
+                            hardware troubleshooting services.
+                        </p>
+
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Enlarged image viewer -->
+
+        <dialog id="gallery-dialog"
+                aria-labelledby="gallery-title">
+
+            <button type="button"
+                    id="close-gallery"
+                    class="button secondary"
+                    autofocus>
+                Close
+            </button>
+
+            <h2 id="gallery-title">Gallery Image</h2>
+
+            <img id="large-gallery-image"
+                 src="images/desktop.jpg"
+                 alt="Gaming desktop computer">
+
+            <p id="gallery-caption"></p>
+
+            <p id="gallery-counter" role="status"></p>
+
+            <div class="gallery-controls">
+
+                <button type="button"
+                        id="previous-image"
+                        class="button secondary">
+                    Previous
+                </button>
+
+                <button type="button"
+                        id="next-image"
+                        class="button primary">
+                    Next
+                </button>
+
+            </div>
+
+        </dialog>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <h3>TechNova Computers</h3>
+
+            <p>Technology for work, study and gaming.</p>
+
+            <p>
+                <a href="contact.html">Contact Us</a>
+            </p>
+
+            <p>
+                Fictional business created for an ICT726
+                academic project. No real purchases are processed.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

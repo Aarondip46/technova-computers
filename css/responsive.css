@@ -1,0 +1,230 @@
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets and smaller laptops */
+
+@media screen and (max-width: 1000px) {
+
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-layout {
+        gap: 25px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+}
+
+/* Mobile navigation and layout */
+
+@media screen and (max-width: 859px) {
+
+    .header-inner {
+        flex-wrap: wrap;
+    }
+
+    .site-header nav {
+        width: 100%;
+    }
+
+    .site-header nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+
+    .site-header nav a {
+        padding: 12px;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .two-column {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        min-height: 260px;
+    }
+
+}
+
+/* Mobile phones */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-visual {
+        min-height: 200px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .site-footer {
+        padding: 25px 0;
+    }
+
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+/* Products page responsiveness */
+
+@media screen and (max-width: 1000px) {
+
+    .product-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shop-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .product-filters {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shopping-cart {
+        padding: 18px;
+    }
+
+    .product-image-placeholder {
+        min-height: 150px;
+    }
+
+}
+
+
+/* Services and About page responsiveness */
+
+@media screen and (max-width: 859px) {
+
+    .feature-visual {
+        min-height: 250px;
+    }
+
+    .feature-layout {
+        gap: 25px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .feature-visual {
+        min-height: 200px;
+        padding: 15px;
+    }
+
+    .faq-list details {
+        padding: 15px;
+    }
+
+}
+
+
+/* Gallery mobile responsiveness */
+
+@media screen and (max-width: 600px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card figcaption {
+        padding: 0 15px 15px;
+    }
+
+    .gallery-button span {
+        padding: 12px 15px;
+    }
+
+    #gallery-dialog {
+        padding: 15px;
+    }
+
+}
+
+/* Contact page responsiveness */
+
+@media screen and (max-width: 859px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .contact-form-card {
+        padding: 20px;
+    }
+
+}

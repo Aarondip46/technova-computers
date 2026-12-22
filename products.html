@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse computers and technology accessories at TechNova Computers">
+
+    <title>TechNova Computers | Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/products.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Header -->
+
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html">
+                TechNova Computers
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="site-nav"
+                    hidden>
+                Menu
+            </button>
+
+            <nav id="site-nav" aria-label="Main navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+
+                    <li>
+                        <a href="products.html" aria-current="page">
+                            Products
+                        </a>
+                    </li>
+
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page introduction -->
+
+        <section class="container page-intro">
+
+            <h1>Our Products</h1>
+
+            <p>
+                Explore our range of laptops, gaming computers,
+                monitors, computer components and accessories.
+                All products and prices are demonstration examples.
+            </p>
+
+        </section>
+
+        <!-- Search and filtering -->
+
+        <section class="container">
+
+            <div class="product-filters">
+
+                <div class="filter-field">
+
+                    <label for="product-search">
+                        Search Products
+                    </label>
+
+                    <input
+                        type="search"
+                        id="product-search"
+                        placeholder="Search computers or accessories">
+
+                </div>
+
+                <div class="filter-field">
+
+                    <label for="category-filter">
+                        Category
+                    </label>
+
+                    <select id="category-filter">
+
+                        <option value="all">All Products</option>
+                        <option value="Laptops">Laptops</option>
+                        <option value="Desktops">Desktop Computers</option>
+                        <option value="Monitors">Monitors</option>
+                        <option value="Components">PC Components</option>
+                        <option value="Accessories">Accessories</option>
+
+                    </select>
+
+                </div>
+
+                <div class="filter-field">
+
+                    <label for="price-sort">
+                        Sort By
+                    </label>
+
+                    <select id="price-sort">
+
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+
+                    </select>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="reset-filters"
+                    class="button secondary">
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Product catalogue and cart -->
+
+        <section class="container section shop-layout">
+
+            <div>
+
+                <h2>Available Products</h2>
+
+                <p id="product-count" role="status"></p>
+
+                <div id="product-grid" class="card-grid product-grid">
+                    <!-- Products generated using JavaScript -->
+                </div>
+
+                <noscript>
+                    <p>Please enable JavaScript to view the products.</p>
+                </noscript>
+
+            </div>
+
+            <!-- Shopping cart -->
+
+            <aside class="shopping-cart"
+                   aria-labelledby="cart-heading">
+
+                <h2 id="cart-heading">Shopping Cart</h2>
+
+                <p id="cart-count">0 items</p>
+
+                <div id="cart-items">
+
+                    <p>Your cart is empty.</p>
+
+                </div>
+
+                <div class="cart-total">
+
+                    <strong>Total:</strong>
+
+                    <strong id="cart-total">$0.00</strong>
+
+                </div>
+
+                <button
+                    id="checkout-button"
+                    type="button"
+                    class="button primary full-width"
+                    disabled>
+
+                    Demo Checkout
+
+                </button>
+
+                <button
+                    id="clear-cart"
+                    type="button"
+                    class="button secondary full-width"
+                    disabled>
+
+                    Clear Cart
+
+                </button>
+
+                <p id="cart-status" role="status"></p>
+
+                <p class="small-text">
+                    This is a demonstration store.
+                    No payments or real orders are processed.
+                </p>
+
+            </aside>
+
+        </section>
+
+        <!-- Product details dialog -->
+
+        <dialog id="product-dialog"
+                aria-labelledby="detail-name">
+
+            <button
+                type="button"
+                id="close-dialog"
+                class="button secondary">
+
+                Close
+
+            </button>
+
+            <div id="detail-visual" class="product-image-placeholder">
+                Product image to be added
+            </div>
+
+            <h2 id="detail-name"></h2>
+
+            <p id="detail-spec"></p>
+
+            <p id="detail-description"></p>
+
+            <p id="detail-price" class="price"></p>
+
+            <button
+                type="button"
+                id="detail-add"
+                class="button primary">
+
+                Add to Cart
+
+            </button>
+
+        </dialog>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <h3>TechNova Computers</h3>
+
+            <p>Technology for work, study and gaming.</p>
+
+            <p>
+                <a href="contact.html">Contact Us</a>
+            </p>
+
+            <p>
+                Fictional business created for an ICT726
+                academic project. No real purchases are processed.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

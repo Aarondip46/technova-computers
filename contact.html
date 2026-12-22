@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact TechNova Computers for product and computer service enquiries">
+
+    <title>TechNova Computers | Contact</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/contact.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Header and navigation -->
+
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html">
+                TechNova Computers
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="site-nav"
+                    hidden>
+                Menu
+            </button>
+
+            <nav id="site-nav" aria-label="Main navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+
+                    <li>
+                        <a href="contact.html" aria-current="page">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Contact introduction -->
+
+        <section class="surface section">
+
+            <div class="container">
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    Have a question about computers, products
+                    or technical services? Use our demonstration
+                    enquiry form to explore how customer support
+                    could work.
+                </p>
+
+                <div class="card-grid">
+
+                    <article class="card">
+
+                        <h3>Email</h3>
+
+                        <p>Example business email:</p>
+
+                        <a href="mailto:hello@technova.example">
+                            hello@technova.example
+                        </a>
+
+                        <p class="small-text">
+                            Demonstration email address only.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <h3>Support Hours</h3>
+
+                        <p>Monday – Friday</p>
+
+                        <p>9:00 AM – 5:00 PM</p>
+
+                        <p class="small-text">
+                            Example operating hours.
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+                        <h3>Social Media</h3>
+
+                        <p>
+
+                            <a href="https://www.facebook.com/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Facebook
+                            </a>
+
+                        </p>
+
+                        <p>
+
+                            <a href="https://www.instagram.com/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Instagram
+                            </a>
+
+                        </p>
+
+                        <p class="small-text">
+                            Platform links only. No business
+                            social media accounts are operated.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact form section -->
+
+        <section class="container section contact-layout">
+
+            <div>
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Complete the enquiry form to demonstrate
+                    how customers could contact TechNova Computers.
+                </p>
+
+                <p>
+                    Please use fictional information only.
+                    Fields marked with an asterisk (*) are required.
+                </p>
+
+            </div>
+
+            <div class="contact-form-card">
+
+                <form id="contact-form" autocomplete="off">
+
+                    <!-- Name -->
+
+                    <div class="form-group">
+
+                        <label for="full-name">
+                            Full Name *
+                        </label>
+
+                        <input type="text"
+                               id="full-name"
+                               name="full-name"
+                               placeholder="Enter your name"
+                               required
+                               minlength="2"
+                               maxlength="80"
+                               aria-describedby="name-error">
+
+                        <span id="name-error"
+                              class="form-error"></span>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address *
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="example@example.com"
+                               required
+                               maxlength="120"
+                               aria-describedby="email-error">
+
+                        <span id="email-error"
+                              class="form-error"></span>
+
+                    </div>
+
+                    <!-- Enquiry topic -->
+
+                    <div class="form-group">
+
+                        <label for="topic">
+                            Enquiry Topic *
+                        </label>
+
+                        <select id="topic"
+                                name="topic"
+                                required
+                                aria-describedby="topic-error">
+
+                            <option value="">
+                                Select an enquiry topic
+                            </option>
+
+                            <option value="product">
+                                Product Enquiry
+                            </option>
+
+                            <option value="custom">
+                                Custom PC Building
+                            </option>
+
+                            <option value="upgrade">
+                                Hardware Upgrades
+                            </option>
+
+                            <option value="repair">
+                                Computer Repairs
+                            </option>
+
+                            <option value="support">
+                                Technical Support
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                        <span id="topic-error"
+                              class="form-error"></span>
+
+                    </div>
+
+                    <!-- Message -->
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Your Message *
+                        </label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="6"
+                                  placeholder="How can we help you?"
+                                  required
+                                  minlength="10"
+                                  maxlength="500"
+                                  aria-describedby="message-error"></textarea>
+
+                        <span id="message-error"
+                              class="form-error"></span>
+
+                    </div>
+
+                    <!-- Privacy confirmation -->
+
+                    <div class="form-group">
+
+                        <label class="privacy-label"
+                               for="privacy-confirm">
+
+                            <input type="checkbox"
+                                   id="privacy-confirm"
+                                   name="privacy-confirm"
+                                   required
+                                   aria-describedby="privacy-error">
+
+                            <span>
+                                I understand this is an academic
+                                demonstration and will only use
+                                fictional information. *
+                            </span>
+
+                        </label>
+
+                        <span id="privacy-error"
+                              class="form-error"></span>
+
+                    </div>
+
+                    <!-- Submission button -->
+
+                    <button type="submit"
+                            id="submit-enquiry"
+                            class="button primary"
+                            disabled>
+                        Submit Enquiry
+                    </button>
+
+                    <p id="form-status" role="status"></p>
+
+                    <noscript>
+                        <p>
+                            Please enable JavaScript to test
+                            the enquiry form.
+                        </p>
+                    </noscript>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Privacy information -->
+
+        <section class="surface section"
+                 id="privacy-information">
+
+            <div class="container">
+
+                <h2>Privacy Information</h2>
+
+                <p>
+                    TechNova Computers is a fictional academic
+                    website. This contact form is designed to
+                    demonstrate client-side validation only.
+                    No personal information is transmitted to
+                    a server, collected or stored.
+                </p>
+
+                <p>
+                    Please do not enter real personal information,
+                    passwords or financial details.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <h3>TechNova Computers</h3>
+
+            <p>Technology for work, study and gaming.</p>
+
+            <p>
+                <a href="#privacy-information">
+                    Privacy Information
+                </a>
+            </p>
+
+            <p>
+                Fictional business created for an ICT726
+                academic project. No real purchases are processed.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
